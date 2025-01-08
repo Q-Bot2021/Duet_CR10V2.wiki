@@ -8,3 +8,5 @@ This is the opposite requirement for the duet PS_On pin:
 The Power_On pin of the 24PIN ATX Power connector carries a control signal that is [pulled up](https://en.wikipedia.org/wiki/Pull-up_resistor) to +5 V by the PSU and must be driven low to turn on the PSU.
 
 So we need to reverse the logic of the PS_On pin of the duet.  We can do this with PNP transistor.
+
+To support the 5V hardware while the HV supply is off, this is the proposed device: https://www.digikey.com.br/en/products/detail/mean-well-usa-inc/irm-60-5/7704692
